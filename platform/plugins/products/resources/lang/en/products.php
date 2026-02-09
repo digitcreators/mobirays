@@ -1,0 +1,80 @@
+<?php
+
+return [
+    'create' => 'Create new product',
+    'form' => [
+        'name' => 'Name',
+        'name_placeholder' => 'product\'s name (Maximum :c characters)',
+        'description' => 'Description',
+        'description_placeholder' => 'Short description for product (Maximum :c characters)',
+        'categories' => 'Categories',
+        'tags' => 'Tags',
+        'tags_placeholder' => 'Tags',
+        'content' => 'Content',
+        'is_featured' => 'Is featured?',
+        'note' => 'Note content',
+        'format_type' => 'Format',
+    ],
+    'cannot_delete' => 'product could not be deleted',
+    'product_deleted' => 'product deleted',
+    'products' => 'Products',
+    'product' => 'Product',
+    'edit_this_product' => 'Edit this product',
+    'no_new_product_now' => 'There is no new product now!',
+    'menu_name' => 'Products',
+    'widget_products_recent' => 'Recent products',
+    'categories' => 'Categories',
+    'category' => 'Category',
+    'author' => 'Author',
+    'export' => [
+        'description' => 'Export products to CSV/Excel file.',
+        'total' => 'Total products',
+    ],
+    'import' => [
+        'description' => 'Import products from CSV/Excel file.',
+        'done_message' => ':created products created and :updated products updated.',
+        'rules' => [
+            'nullable_string_max' => ':attribute can be empty or a string with a maximum length of :max characters if provided.',
+            'sometimes_array' => ':attribute can be left empty or must be an array if provided.',
+            'in' => ':attribute must be one of the following values: :values.',
+            'nullable_string' => ':attribute can be left empty or must be a string if provided.',
+            'nullable_string_max_in' => ':attribute can be left empty or must be a string with a maximum length of :max characters if provided and must be one of the following values: :values.',
+        ],
+    ],
+
+    'attributes' => [
+        'form' => [
+            'name' => 'Add Attribute',
+            'name_placeholder' => 'Attribute\'s name (Maximum 120 characters)',
+            'description' => 'Description',
+            'description_placeholder' => 'Short description for Attribute (Maximum 400 characters)',
+            'categories' => 'Categories',
+        ],
+
+        'menu_name' => 'Attributes',
+        'create' => 'Create New Attribue',
+        'cannot_delete' => 'Attribute could not be deleted',
+        'deleted' => 'Attribute deleted',
+        'menu' => 'Attributes',
+        'edit_this_Attribute' => 'Edit this Attribute',
+        'menu_name' => 'Attributes',
+    ],
+    'brands' => [
+        'form' => [
+            'name' => 'Add Brand',
+            'name_placeholder' => 'Brand\'s name (Maximum 120 characters)',
+            'description' => 'Description',
+            'description_placeholder' => 'Short description for Brand (Maximum 400 characters)',
+            'categories' => 'Categories',
+        ],
+
+        'menu_name' => 'Brands',
+        'create' => 'Create New Brand',
+        'cannot_delete' => 'Brand could not be deleted',
+        'deleted' => 'Brand deleted',
+        'menu' => 'Brands',
+        'edit_item' => 'Edit ":name"',
+        'edit_this_Brand' => 'Edit this Brand',
+        'menu_name' => 'Brands',
+    ],
+];

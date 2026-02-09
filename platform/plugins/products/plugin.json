@@ -1,0 +1,12 @@
+
+{
+    "id": "botble/products",
+    "name": "Products",
+    "namespace": "Botble\\Products\\",
+    "provider": "Botble\\Products\\Providers\\ProductsServiceProvider",
+    "author": "Botble Technologies",
+    "url": "https://botble.com",
+    "version": "1.0",
+     "description": "Manage products, product categories, tags"
+}
+
